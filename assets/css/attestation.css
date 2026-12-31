@@ -1,0 +1,27 @@
+/* Attestation imprimable : une page A4, fidèle au canevas Word (docs/caneva-quittance.docx). */
+@page{size:A4;margin:0}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Arial,Helvetica,sans-serif;color:#000;width:210mm;height:296mm;margin:0 auto;padding:9mm 11mm 7mm;display:flex;flex-direction:column}
+.hdr{display:flex;align-items:flex-start;justify-content:space-between}
+.hdr .embleme{width:24mm;height:auto}
+.flag{width:36mm;height:21mm;display:flex;flex:none;margin-top:1mm}
+.flag .fv{width:40%;background:#008751}
+.flag .fr{flex:1;display:flex;flex-direction:column}
+.flag .fr div{flex:1}.flag .fy{background:#FCD116}.flag .fred{background:#E8112D}
+.repub{text-align:center;font-size:29pt;letter-spacing:.5px;margin-top:4mm}
+.tri{display:flex;width:112mm;height:2.4mm;margin:2mm auto 0}
+.tri div{flex:1}.g{background:#008751}.y{background:#FCD116}.r{background:#E8112D}
+.ministry{font-size:10pt;font-weight:bold;text-align:center;margin-top:5mm;line-height:1.35}
+.sep{font-size:11pt;font-weight:bold;text-align:center;margin:2.5mm 0;letter-spacing:1px}
+.direction{font-size:13pt;text-align:center}
+.titre{font-size:16.5pt;font-weight:bold;text-decoration:underline;text-align:center;line-height:1.3;margin:3mm 6mm 0}
+.dossier{text-align:center;margin-top:3mm}
+.dossier-box{display:inline-block;border:1.4px solid #000;border-radius:2.5mm;padding:1.6mm 10mm;font-weight:bold;font-size:11pt;min-width:78mm}
+.info-rect{border:1.3px solid #000;border-radius:8mm;padding:7mm 9mm;margin-top:4mm;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly}
+.info-row{display:flex;justify-content:space-between;align-items:baseline;gap:8mm;padding:0.6mm 0}
+.info-lbl{font-family:"Times New Roman",Times,serif;font-size:8.5pt;letter-spacing:.6px;text-transform:uppercase;color:#5B6472;white-space:normal}
+.info-val{font-size:10pt;color:#000;text-align:right;overflow-wrap:anywhere}
+.fait{margin-top:5mm;text-align:right;font-size:10.5pt}
+.mention{margin-top:2mm;text-align:center;font-size:10pt}
+.fline{border:none;border-top:1.2px solid #5B84C4;margin:3mm -11mm 3mm}
+.footer{font-size:10pt;text-align:center;line-height:1.45}

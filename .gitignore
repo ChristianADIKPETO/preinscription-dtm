@@ -1,0 +1,16 @@
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Dépendances et sorties locales (si un outillage est ajouté un jour)
+node_modules/
+dist/
+.env
+.env.local
+
+# Fichiers temporaires
+*.tmp
+*.log
